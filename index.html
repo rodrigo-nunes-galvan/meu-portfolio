@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Meu Portfólio</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre Mim</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO SOBRE MIM -->
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <div class="sobre-conteudo">
+                    <div class="sobre-texto">
+                        <p>Olá! Meu nome é <strong>Rodrigo Nunes de Paula Galvan</strong>. Sou estudante de Tecnologia e apaixonado por programação, design e inovação.</p>
+                        <p>Tenho interesse em desenvolvimento web e soluções tecnológicas que facilitam o dia a dia das pessoas.</p>
+                        <p>Estou sempre buscando aprender novas tecnologias e melhorar minhas habilidades para criar projetos incríveis.</p>
+                    </div>
+                    <div class="sobre-imagem">
+                        <img src="imagens/perfil.jpg" alt="Minha foto" onerror="this.src='https://via.placeholder.com/200'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO FORMAÇÃO -->
+        <section id="formacao" class="secao fundo-claro">
+            <div class="container">
+                <h2>Formação</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>🎓 Ensino Superior</h3>
+                        <p>Tecnólogo em Análise e Desenvolvimento de Sistemas</p>
+                        <p>Universidade Uninter - Cursando</p>
+                    </div>
+                    <div class="card">
+                        <h3>📚 Cursos Complementares</h3>
+                        <p>HTML, CSS e JavaScript - 80h</p>
+                        <p>Python para Análise de Dados - 60h</p>
+                        <p>Banco de Dados SQL - 40h</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌎 Idiomas</h3>
+                        <p>Português - Nativo</p>
+                        <p>Inglês - Básico</p>
+                        <p>Espanhol - Básico</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PORTFÓLIO -->
+        <section id="portfolio" class="secao">
+            <div class="container">
+                <h2>Portfólio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img src="imagens/game01.png" alt="Projeto Game 01" onerror="this.src='https://via.placeholder.com/300x200?text=Game+01'">
+                        <h3>Jogo da Velha</h3>
+                        <p>Jogo desenvolvido com HTML, CSS e JavaScript.</p>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="imagens/game02.png" alt="Projeto Game 02" onerror="this.src='https://via.placeholder.com/300x200?text=Game+02'">
+                        <h3>Jogo da Memória</h3>
+                        <p>Jogo interativo com cartas e temporizador.</p>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="imagens/game03.png" alt="Projeto Game 03" onerror="this.src='https://via.placeholder.com/300x200?text=Game+03'">
+                        <h3>Space Shooter</h3>
+                        <p>Jogo no estilo nave espacial com JavaScript.</p>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="imagens/smartphone01.png" alt="App Smartphone" onerror="this.src='https://via.placeholder.com/300x200?text=App+Smartphone'">
+                        <h3>App To-Do List</h3>
+                        <p>Aplicativo de tarefas para celular.</p>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="imagens/tecnologia01.png" alt="Tecnologia 01" onerror="this.src='https://via.placeholder.com/300x200?text=Tecnologia+01'">
+                        <h3>Site E-commerce</h3>
+                        <p>Loja virtual completa com carrinho de compras.</p>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="imagens/tecnologia02.png" alt="Tecnologia 02" onerror="this.src='https://via.placeholder.com/300x200?text=Tecnologia+02'">
+                        <h3>Dashboard</h3>
+                        <p>Painel administrativo com gráficos interativos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONTATO -->
+        <section id="contato" class="secao fundo-claro">
+            <div class="container">
+                <h2>Contato</h2>
+                <div class="contato-container">
+                    <form id="formContato" class="form-contato">
+                        <div class="form-group">
+                            <label for="nome">Nome completo: </label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone: </label>
+                            <input type="tel" id="telefone" name="telefone">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-enviar">Enviar mensagem</button>
+                    </form>
+                    <div class="info-contato">
+                        <h3>Outros contatos</h3>
+                        <p>📧 rodrigongalvan@gmail.com</p>
+                        <p>📱 (48) 99938-8756</p>
+                        <p>💼 LinkedIn: https://www.linkedin.com/in/rodrigo-galvan-6852051a5/</p>
+                        <p>🐙 GitHub: https://github.com/rodrigo-nunes-galvan</p>
+                    </div>
+                </div>
+                <div id="mensagemSucesso" class="mensagem-sucesso" style="display: none;">
+                    ✅ Mensagem enviada com sucesso! Entrarei em contato em breve.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Meu Portfólio - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
